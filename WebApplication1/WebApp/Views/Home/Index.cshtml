@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Placement Predictor";
+}
+
+<h2>Placement Predictor</h2>
+
+<form method="post" action="/Home/Predict">
+
+    <label>CGPA</label>
+    <input type="text" name="cgpa" />
+
+    <br /><br />
+
+    <label>Internships</label>
+    <input type="text" name="internships" />
+
+    <br /><br />
+
+    <button type="submit">Predict Salary</button>
+
+</form>
+
+<br />
+
+@if(ViewBag.Result != null)
+{
+    <h3>Predicted Salary: @ViewBag.Result LPA</h3>
+}
